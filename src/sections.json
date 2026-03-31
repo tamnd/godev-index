@@ -1,0 +1,2450 @@
+{
+  "title": "Go Learning Resources",
+  "intro": "A curated guide to everything on [go.dev](https://go.dev), organized for learners and practitioners. Whether you're writing your first `Hello, World!` or digging into compiler internals, there's something here for you.",
+  "sections": [
+    {
+      "label": "Start Here",
+      "description": "If you're new to Go, this is the path:",
+      "format": "list",
+      "items": [
+        {
+          "url": "https://go.dev/learn/",
+          "title": "Learn Go",
+          "path": "learn",
+          "desc": "Official learning hub with books, courses, and guided tutorials"
+        },
+        {
+          "url": "https://go.dev/tour/",
+          "title": "A Tour of Go",
+          "path": "tour",
+          "desc": "Interactive introduction you can do in your browser"
+        },
+        {
+          "url": "https://go.dev/doc/code",
+          "title": "How to Write Go Code",
+          "path": "doc/code",
+          "desc": "Setting up your workspace and writing your first program"
+        },
+        {
+          "url": "https://go.dev/doc/effective_go",
+          "title": "Effective Go",
+          "path": "doc/effective_go",
+          "desc": "The style and idioms that make Go code feel like Go"
+        },
+        {
+          "url": "https://go.dev/doc/faq",
+          "title": "Frequently Asked Questions",
+          "path": "doc/faq",
+          "desc": "Honest answers to \"but why does Go...?\""
+        }
+      ]
+    },
+    {
+      "label": "Tutorials",
+      "description": "Hands-on, step-by-step guides. Best done in order if you're starting out.",
+      "format": "list",
+      "items": [
+        {
+          "url": "https://go.dev/doc/tutorial/getting-started",
+          "title": "Getting started",
+          "path": "doc/tutorial/getting-started",
+          "desc": "Install Go and write your first program"
+        },
+        {
+          "url": "https://go.dev/doc/tutorial/create-module",
+          "title": "Create a module",
+          "path": "doc/tutorial/create-module",
+          "desc": "Build something reusable"
+        },
+        {
+          "url": "https://go.dev/doc/tutorial/workspaces",
+          "title": "Getting started with multi-module workspaces",
+          "path": "doc/tutorial/workspaces",
+          "desc": "Work across multiple modules locally"
+        },
+        {
+          "url": "https://go.dev/doc/tutorial/database-access",
+          "title": "Accessing a relational database",
+          "path": "doc/tutorial/database-access",
+          "desc": "Connect to SQL, query rows, handle transactions"
+        },
+        {
+          "url": "https://go.dev/doc/tutorial/web-service-gin",
+          "title": "Developing a RESTful API with Go and Gin",
+          "path": "doc/tutorial/web-service-gin",
+          "desc": "Build a web service"
+        },
+        {
+          "url": "https://go.dev/doc/tutorial/generics",
+          "title": "Getting started with generics",
+          "path": "doc/tutorial/generics",
+          "desc": "Write type-safe generic functions"
+        },
+        {
+          "url": "https://go.dev/doc/tutorial/fuzz",
+          "title": "Getting started with fuzzing",
+          "path": "doc/tutorial/fuzz",
+          "desc": "Find bugs automatically with fuzz testing"
+        },
+        {
+          "url": "https://go.dev/doc/tutorial/govulncheck",
+          "title": "Find and fix vulnerable dependencies with govulncheck",
+          "path": "doc/tutorial/govulncheck",
+          "desc": "Security scanning for your project"
+        },
+        {
+          "url": "https://go.dev/doc/tutorial/govulncheck-ide",
+          "title": "Vulnerability scanning in your IDE",
+          "path": "doc/tutorial/govulncheck-ide",
+          "desc": "Real-time vulnerability detection"
+        }
+      ]
+    },
+    {
+      "label": "Language Specification & Reference",
+      "description": "The definitive source of truth for the language.",
+      "format": "list",
+      "items": [
+        {
+          "url": "https://go.dev/ref/spec",
+          "title": "The Go Programming Language Specification",
+          "path": "ref/spec",
+          "desc": "Every rule, every edge case, all of it"
+        },
+        {
+          "url": "https://go.dev/ref/mod",
+          "title": "Go Modules Reference",
+          "path": "ref/mod",
+          "desc": "Complete reference for the module system (`go.mod`, `go.sum`, commands)"
+        },
+        {
+          "url": "https://go.dev/doc/comment",
+          "title": "Go Doc Comments",
+          "path": "doc/comment",
+          "desc": "How to write documentation comments that tools understand"
+        },
+        {
+          "url": "https://go.dev/ref/mem",
+          "title": "Go Memory Model",
+          "path": "ref/mem",
+          "desc": "Guarantees about when goroutines can see each other's writes"
+        },
+        {
+          "url": "https://go.dev/doc/gdb",
+          "title": "Debugging with GDB",
+          "path": "doc/gdb",
+          "desc": "Lower-level debugging when Delve isn't enough"
+        }
+      ]
+    },
+    {
+      "label": "Modules & Dependencies",
+      "format": "list",
+      "items": [
+        {
+          "url": "https://go.dev/doc/modules/managing-dependencies",
+          "title": "Managing dependencies",
+          "path": "doc/modules/managing-dependencies",
+          "desc": "Adding, upgrading, and removing dependencies"
+        },
+        {
+          "url": "https://go.dev/doc/modules/developing",
+          "title": "Developing and publishing modules",
+          "path": "doc/modules/developing",
+          "desc": "Creating modules others can use"
+        },
+        {
+          "url": "https://go.dev/doc/modules/release-workflow",
+          "title": "Module release and versioning workflow",
+          "path": "doc/modules/release-workflow",
+          "desc": "When to tag, how to version"
+        },
+        {
+          "url": "https://go.dev/doc/modules/managing-source",
+          "title": "Managing module source",
+          "path": "doc/modules/managing-source",
+          "desc": "Repository layout and organization"
+        },
+        {
+          "url": "https://go.dev/doc/modules/version-numbers",
+          "title": "Module version numbering",
+          "path": "doc/modules/version-numbers",
+          "desc": "What v1.2.3 actually means"
+        },
+        {
+          "url": "https://go.dev/doc/modules/major-version",
+          "title": "Major version updates",
+          "path": "doc/modules/major-version",
+          "desc": "The v2+ story and import path changes"
+        },
+        {
+          "url": "https://go.dev/doc/modules/publishing",
+          "title": "Publishing a module",
+          "path": "doc/modules/publishing",
+          "desc": "Making your module available to the world"
+        },
+        {
+          "url": "https://go.dev/doc/modules/layout",
+          "title": "Module layout",
+          "path": "doc/modules/layout",
+          "desc": "Recommended project structure"
+        },
+        {
+          "url": "https://go.dev/doc/modules/pruning",
+          "title": "Module graph pruning",
+          "path": "doc/modules/pruning",
+          "desc": "How Go keeps your dependency graph lean"
+        }
+      ]
+    },
+    {
+      "label": "Blog: Language Design & Features",
+      "description": "Posts that explain *why* Go works the way it does.",
+      "format": "blog",
+      "items": [
+        {
+          "url": "https://go.dev/blog/declaration-syntax",
+          "title": "Go's Declaration Syntax",
+          "date": "2010-07-07",
+          "path": "blog/declaration-syntax",
+          "desc": "Why `x int` instead of `int x`"
+        },
+        {
+          "url": "https://go.dev/blog/codelab-share",
+          "title": "Share Memory By Communicating",
+          "date": "2010-07-13",
+          "path": "blog/codelab-share",
+          "desc": "The philosophy behind channels"
+        },
+        {
+          "url": "https://go.dev/blog/defer-panic-and-recover",
+          "title": "Defer, Panic, and Recover",
+          "date": "2010-08-04",
+          "path": "blog/defer-panic-and-recover",
+          "desc": "Go's approach to cleanup and error recovery"
+        },
+        {
+          "url": "https://go.dev/blog/slices-intro",
+          "title": "Go Slices: usage and internals",
+          "date": "2011-01-05",
+          "path": "blog/slices-intro",
+          "desc": "A gentler intro to slices"
+        },
+        {
+          "url": "https://go.dev/blog/laws-of-reflection",
+          "title": "The Laws of Reflection",
+          "date": "2011-09-06",
+          "path": "blog/laws-of-reflection",
+          "desc": "Understanding `reflect` from first principles"
+        },
+        {
+          "url": "https://go.dev/blog/organizing-go-code",
+          "title": "Organizing Go code",
+          "date": "2012-08-16",
+          "path": "blog/organizing-go-code",
+          "desc": "Project structure advice"
+        },
+        {
+          "url": "https://go.dev/blog/maps",
+          "title": "Go maps in action",
+          "date": "2013-02-06",
+          "path": "blog/maps",
+          "desc": "Everything about maps"
+        },
+        {
+          "url": "https://go.dev/blog/slices",
+          "title": "Arrays, slices (and strings): The mechanics of 'append'",
+          "date": "2013-09-26",
+          "path": "blog/slices",
+          "desc": "How slices really work under the hood"
+        },
+        {
+          "url": "https://go.dev/blog/strings",
+          "title": "Strings, bytes, runes and characters in Go",
+          "date": "2013-10-23",
+          "path": "blog/strings",
+          "desc": "The full story of text in Go"
+        },
+        {
+          "url": "https://go.dev/blog/normalization",
+          "title": "Text normalization in Go",
+          "date": "2013-11-26",
+          "path": "blog/normalization",
+          "desc": "Unicode normalization deep dive"
+        },
+        {
+          "url": "https://go.dev/blog/constants",
+          "title": "Constants",
+          "date": "2014-08-25",
+          "path": "blog/constants",
+          "desc": "Untyped constants and why they matter more than you think"
+        },
+        {
+          "url": "https://go.dev/blog/generate",
+          "title": "Generating code",
+          "date": "2014-12-22",
+          "path": "blog/generate",
+          "desc": "`go generate` and code generation patterns"
+        },
+        {
+          "url": "https://go.dev/blog/errors-are-values",
+          "title": "Errors are values",
+          "date": "2015-01-12",
+          "path": "blog/errors-are-values",
+          "desc": "Rob Pike on why `if err != nil` is a feature"
+        },
+        {
+          "url": "https://go.dev/blog/package-names",
+          "title": "Package names",
+          "date": "2015-02-04",
+          "path": "blog/package-names",
+          "desc": "Naming conventions that make APIs pleasant"
+        },
+        {
+          "url": "https://go.dev/blog/examples",
+          "title": "Testable Examples in Go",
+          "date": "2015-05-07",
+          "path": "blog/examples",
+          "desc": "Examples that are also tests"
+        },
+        {
+          "url": "https://go.dev/blog/generic-slice-functions",
+          "title": "Robust generic functions on slices",
+          "date": "2024-02-22",
+          "path": "blog/generic-slice-functions",
+          "desc": "Writing slice utilities that don't surprise you"
+        },
+        {
+          "url": "https://go.dev/blog/coretypes",
+          "title": "Goodbye core types",
+          "date": "2025-03-26",
+          "path": "blog/coretypes",
+          "desc": "Simplifying the type system in Go 1.25"
+        },
+        {
+          "url": "https://go.dev/blog/type-construction-and-cycle-detection",
+          "title": "Type Construction and Cycle Detection",
+          "date": "2026-03-24",
+          "path": "blog/type-construction-and-cycle-detection",
+          "desc": "How the compiler handles recursive types"
+        }
+      ]
+    },
+    {
+      "label": "Blog: Generics",
+      "description": "The multi-year journey from \"maybe someday\" to `func Map[T, U any]`.",
+      "format": "blog",
+      "items": [
+        {
+          "url": "https://go.dev/blog/why-generics",
+          "title": "Why Generics?",
+          "date": "2019-07-31",
+          "path": "blog/why-generics",
+          "desc": "The problem statement, by Ian Lance Taylor"
+        },
+        {
+          "url": "https://go.dev/blog/generics-next-step",
+          "title": "The Next Step for Generics",
+          "date": "2020-06-16",
+          "path": "blog/generics-next-step",
+          "desc": "Updated design with type parameters"
+        },
+        {
+          "url": "https://go.dev/blog/generics-proposal",
+          "title": "A Proposal for Adding Generics to Go",
+          "date": "2021-01-12",
+          "path": "blog/generics-proposal",
+          "desc": "The accepted proposal"
+        },
+        {
+          "url": "https://go.dev/blog/go1.18beta1",
+          "title": "Go 1.18 Beta 1 is available, with generics",
+          "date": "2021-12-14",
+          "path": "blog/go1.18beta1",
+          "desc": "It's happening"
+        },
+        {
+          "url": "https://go.dev/blog/intro-generics",
+          "title": "An Introduction To Generics",
+          "date": "2022-03-22",
+          "path": "blog/intro-generics",
+          "desc": "Practical guide for the rest of us"
+        },
+        {
+          "url": "https://go.dev/blog/when-generics",
+          "title": "When To Use Generics",
+          "date": "2022-04-12",
+          "path": "blog/when-generics",
+          "desc": "And more importantly, when not to"
+        },
+        {
+          "url": "https://go.dev/blog/comparable",
+          "title": "All your comparable types",
+          "date": "2023-02-17",
+          "path": "blog/comparable",
+          "desc": "The nuances of `comparable`"
+        },
+        {
+          "url": "https://go.dev/blog/deconstructing-type-parameters",
+          "title": "Deconstructing Type Parameters",
+          "date": "2023-09-26",
+          "path": "blog/deconstructing-type-parameters",
+          "desc": "Advanced patterns"
+        },
+        {
+          "url": "https://go.dev/blog/type-inference",
+          "title": "Everything You Always Wanted to Know About Type Inference",
+          "date": "2023-10-09",
+          "path": "blog/type-inference",
+          "desc": "How the compiler figures out your types"
+        },
+        {
+          "url": "https://go.dev/blog/generic-interfaces",
+          "title": "Generic interfaces",
+          "date": "2025-07-07",
+          "path": "blog/generic-interfaces",
+          "desc": "Combining generics with interfaces"
+        }
+      ]
+    },
+    {
+      "label": "Blog: Concurrency",
+      "description": "Go's bread and butter.",
+      "format": "blog",
+      "items": [
+        {
+          "url": "https://go.dev/blog/codelab-share",
+          "title": "Share Memory By Communicating",
+          "date": "2010-07-13",
+          "path": "blog/codelab-share",
+          "desc": "Don't communicate by sharing memory"
+        },
+        {
+          "url": "https://go.dev/blog/concurrency-timeouts",
+          "title": "Go Concurrency Patterns: Timing out, moving on",
+          "date": "2010-09-23",
+          "path": "blog/concurrency-timeouts",
+          "desc": "Timeouts with channels"
+        },
+        {
+          "url": "https://go.dev/blog/io2013-talk-concurrency",
+          "title": "Advanced Go Concurrency Patterns",
+          "date": "2013-05-23",
+          "path": "blog/io2013-talk-concurrency",
+          "desc": "Talk by Sameer Ajmani"
+        },
+        {
+          "url": "https://go.dev/blog/race-detector",
+          "title": "Introducing the Go Race Detector",
+          "date": "2013-06-26",
+          "path": "blog/race-detector",
+          "desc": "Finding data races automatically"
+        },
+        {
+          "url": "https://go.dev/blog/pipelines",
+          "title": "Go Concurrency Patterns: Pipelines and cancellation",
+          "date": "2014-03-13",
+          "path": "blog/pipelines",
+          "desc": "Building data pipelines"
+        },
+        {
+          "url": "https://go.dev/blog/context",
+          "title": "Go Concurrency Patterns: Context",
+          "date": "2014-07-29",
+          "path": "blog/context",
+          "desc": "The `context` package explained"
+        },
+        {
+          "url": "https://go.dev/blog/context-and-structs",
+          "title": "Contexts and structs",
+          "date": "2021-02-24",
+          "path": "blog/context-and-structs",
+          "desc": "Where should context go?"
+        },
+        {
+          "url": "https://go.dev/blog/go119runtime",
+          "title": "Go runtime: 4 years later",
+          "date": "2022-09-26",
+          "path": "blog/go119runtime",
+          "desc": "How the scheduler evolved"
+        }
+      ]
+    },
+    {
+      "label": "Blog: Performance & Internals",
+      "description": "For when you need to understand what's happening underneath.",
+      "format": "blog",
+      "items": [
+        {
+          "url": "https://go.dev/blog/pprof",
+          "title": "Profiling Go Programs",
+          "date": "2011-06-24",
+          "path": "blog/pprof",
+          "desc": "CPU and memory profiling with pprof"
+        },
+        {
+          "url": "https://go.dev/blog/go15gc",
+          "title": "Go GC: Prioritizing low latency and simplicity",
+          "date": "2015-08-31",
+          "path": "blog/go15gc",
+          "desc": "The Go 1.5 GC revolution"
+        },
+        {
+          "url": "https://go.dev/blog/go1.7-binary-size",
+          "title": "Smaller Go 1.7 binaries",
+          "date": "2016-08-18",
+          "path": "blog/go1.7-binary-size",
+          "desc": "Binary size optimizations"
+        },
+        {
+          "url": "https://go.dev/blog/ismmkeynote",
+          "title": "Getting to Go: The Journey of Go's GC",
+          "date": "2018-07-12",
+          "path": "blog/ismmkeynote",
+          "desc": "GC history from Rick Hudson"
+        },
+        {
+          "url": "https://go.dev/blog/pgo-preview",
+          "title": "Profile-guided optimization preview",
+          "date": "2023-02-08",
+          "path": "blog/pgo-preview",
+          "desc": "Feeding runtime data back to the compiler"
+        },
+        {
+          "url": "https://go.dev/blog/rebuild",
+          "title": "Perfectly Reproducible, Verified Go Toolchains",
+          "date": "2023-08-28",
+          "path": "blog/rebuild",
+          "desc": "Supply chain integrity"
+        },
+        {
+          "url": "https://go.dev/blog/pgo",
+          "title": "Profile-guided optimization in Go 1.21",
+          "date": "2023-09-05",
+          "path": "blog/pgo",
+          "desc": "PGO goes GA"
+        },
+        {
+          "url": "https://go.dev/blog/execution-traces-2024",
+          "title": "More powerful Go execution traces",
+          "date": "2024-03-14",
+          "path": "blog/execution-traces-2024",
+          "desc": "Runtime tracing improvements"
+        },
+        {
+          "url": "https://go.dev/blog/swisstable",
+          "title": "Faster Go maps with Swiss Tables",
+          "date": "2025-02-26",
+          "path": "blog/swisstable",
+          "desc": "New map internals in Go 1.24"
+        },
+        {
+          "url": "https://go.dev/blog/container-aware-gomaxprocs",
+          "title": "Container-aware GOMAXPROCS",
+          "date": "2025-08-20",
+          "path": "blog/container-aware-gomaxprocs",
+          "desc": "Respecting container CPU limits"
+        },
+        {
+          "url": "https://go.dev/blog/flight-recorder",
+          "title": "Flight Recorder in Go 1.25",
+          "date": "2025-09-26",
+          "path": "blog/flight-recorder",
+          "desc": "Always-on diagnostics"
+        },
+        {
+          "url": "https://go.dev/blog/greenteagc",
+          "title": "The Green Tea Garbage Collector",
+          "date": "2025-10-29",
+          "path": "blog/greenteagc",
+          "desc": "Latest GC improvements"
+        },
+        {
+          "url": "https://go.dev/blog/allocation-optimizations",
+          "title": "Allocating on the Stack",
+          "date": "2026-02-27",
+          "path": "blog/allocation-optimizations",
+          "desc": "Escape analysis and stack allocation"
+        },
+        {
+          "url": "https://go.dev/blog/inliner",
+          "title": "//go:fix inline and the source-level inliner",
+          "date": "2026-03-10",
+          "path": "blog/inliner",
+          "desc": "Source-level optimization"
+        }
+      ]
+    },
+    {
+      "label": "Blog: Error Handling",
+      "format": "blog",
+      "items": [
+        {
+          "url": "https://go.dev/blog/error-handling-and-go",
+          "title": "Error handling and Go",
+          "date": "2011-07-12",
+          "path": "blog/error-handling-and-go",
+          "desc": "The basics of Go error handling"
+        },
+        {
+          "url": "https://go.dev/blog/errors-are-values",
+          "title": "Errors are values",
+          "date": "2015-01-12",
+          "path": "blog/errors-are-values",
+          "desc": "A shift in perspective"
+        },
+        {
+          "url": "https://go.dev/blog/go1.13-errors",
+          "title": "Working with Errors in Go 1.13",
+          "date": "2019-10-17",
+          "path": "blog/go1.13-errors",
+          "desc": "`errors.Is`, `errors.As`, and wrapping"
+        },
+        {
+          "url": "https://go.dev/blog/error-syntax",
+          "title": "On syntactic support for error handling",
+          "date": "2025-06-03",
+          "path": "blog/error-syntax",
+          "desc": "The 2025 discussion on `?` and alternatives"
+        }
+      ]
+    },
+    {
+      "label": "Blog: Testing",
+      "format": "blog",
+      "items": [
+        {
+          "url": "https://go.dev/blog/cover",
+          "title": "The cover story",
+          "date": "2013-12-02",
+          "path": "blog/cover",
+          "desc": "Code coverage in Go"
+        },
+        {
+          "url": "https://go.dev/blog/subtests",
+          "title": "Using Subtests and Sub-benchmarks",
+          "date": "2016-10-03",
+          "path": "blog/subtests",
+          "desc": "Table-driven tests done right"
+        },
+        {
+          "url": "https://go.dev/blog/fuzz-beta",
+          "title": "Fuzzing is Beta Ready",
+          "date": "2021-06-03",
+          "path": "blog/fuzz-beta",
+          "desc": "Introduction to Go's fuzzer"
+        },
+        {
+          "url": "https://go.dev/blog/integration-test-coverage",
+          "title": "Code coverage for Go integration tests",
+          "date": "2023-03-08",
+          "path": "blog/integration-test-coverage",
+          "desc": "Coverage beyond unit tests"
+        },
+        {
+          "url": "https://go.dev/blog/deadcode",
+          "title": "Finding unreachable functions with deadcode",
+          "date": "2023-12-12",
+          "path": "blog/deadcode",
+          "desc": "Static analysis for dead code"
+        },
+        {
+          "url": "https://go.dev/blog/synctest",
+          "title": "Testing concurrent code with testing/synctest",
+          "date": "2025-02-19",
+          "path": "blog/synctest",
+          "desc": "Deterministic concurrency testing"
+        },
+        {
+          "url": "https://go.dev/blog/testing-b-loop",
+          "title": "More predictable benchmarking with testing.B.Loop",
+          "date": "2025-04-02",
+          "path": "blog/testing-b-loop",
+          "desc": "Better benchmark patterns"
+        },
+        {
+          "url": "https://go.dev/blog/testing-time",
+          "title": "Testing Time (and other asynchronicities)",
+          "date": "2025-08-26",
+          "path": "blog/testing-time",
+          "desc": "Dealing with time in tests"
+        }
+      ]
+    },
+    {
+      "label": "Blog: Security",
+      "format": "blog",
+      "items": [
+        {
+          "url": "https://go.dev/blog/path-security",
+          "title": "Command PATH security in Go",
+          "date": "2021-01-19",
+          "path": "blog/path-security",
+          "desc": "Avoiding command injection"
+        },
+        {
+          "url": "https://go.dev/blog/tls-cipher-suites",
+          "title": "Automatic cipher suite ordering in crypto/tls",
+          "date": "2021-09-15",
+          "path": "blog/tls-cipher-suites",
+          "desc": "TLS best practices"
+        },
+        {
+          "url": "https://go.dev/blog/supply-chain",
+          "title": "How Go Mitigates Supply Chain Attacks",
+          "date": "2022-03-31",
+          "path": "blog/supply-chain",
+          "desc": "Security design decisions"
+        },
+        {
+          "url": "https://go.dev/blog/vuln",
+          "title": "Vulnerability Management for Go",
+          "date": "2022-09-06",
+          "path": "blog/vuln",
+          "desc": "The vulnerability ecosystem"
+        },
+        {
+          "url": "https://go.dev/blog/govulncheck",
+          "title": "Govulncheck v1.0.0 is released!",
+          "date": "2023-07-13",
+          "path": "blog/govulncheck",
+          "desc": "Dependency vulnerability scanning"
+        },
+        {
+          "url": "https://go.dev/blog/chacha8rand",
+          "title": "Secure Randomness in Go 1.22",
+          "date": "2024-05-02",
+          "path": "blog/chacha8rand",
+          "desc": "ChaCha8 replaces the old PRNG"
+        },
+        {
+          "url": "https://go.dev/blog/cleanups-and-weak",
+          "title": "From unique to cleanups and weak",
+          "date": "2025-03-06",
+          "path": "blog/cleanups-and-weak",
+          "desc": "New low-level efficiency tools"
+        },
+        {
+          "url": "https://go.dev/blog/osroot",
+          "title": "Traversal-resistant file APIs",
+          "date": "2025-03-12",
+          "path": "blog/osroot",
+          "desc": "Safe file path handling"
+        },
+        {
+          "url": "https://go.dev/blog/tob-crypto-audit",
+          "title": "Go Cryptography Security Audit",
+          "date": "2025-05-19",
+          "path": "blog/tob-crypto-audit",
+          "desc": "Third-party audit results"
+        },
+        {
+          "url": "https://go.dev/blog/fips140",
+          "title": "The FIPS 140-3 Go Cryptographic Module",
+          "date": "2025-07-15",
+          "path": "blog/fips140",
+          "desc": "FIPS compliance in Go"
+        }
+      ]
+    },
+    {
+      "label": "Blog: Tooling",
+      "format": "blog",
+      "items": [
+        {
+          "url": "https://go.dev/blog/godoc",
+          "title": "Godoc: documenting Go code",
+          "date": "2011-03-31",
+          "path": "blog/godoc",
+          "desc": "Documentation tooling"
+        },
+        {
+          "url": "https://go.dev/blog/playground",
+          "title": "Inside the Go Playground",
+          "date": "2013-12-12",
+          "path": "blog/playground",
+          "desc": "How play.golang.org works"
+        },
+        {
+          "url": "https://go.dev/blog/debug-opt",
+          "title": "Debugging what you deploy in Go 1.12",
+          "date": "2019-03-21",
+          "path": "blog/debug-opt",
+          "desc": "Better debug info in optimized builds"
+        },
+        {
+          "url": "https://go.dev/blog/vscode-go",
+          "title": "The VS Code Go extension joins the Go project",
+          "date": "2020-06-09",
+          "path": "blog/vscode-go",
+          "desc": "Official VS Code support"
+        },
+        {
+          "url": "https://go.dev/blog/gopls-vscode-go",
+          "title": "Gopls on by default in VS Code",
+          "date": "2021-02-01",
+          "path": "blog/gopls-vscode-go",
+          "desc": "Language server improvements"
+        },
+        {
+          "url": "https://go.dev/blog/tutorials-go1.18",
+          "title": "Two New Tutorials for 1.18",
+          "date": "2022-01-14",
+          "path": "blog/tutorials-go1.18",
+          "desc": "Learning generics and fuzzing"
+        },
+        {
+          "url": "https://go.dev/blog/gonew",
+          "title": "Experimenting with project templates",
+          "date": "2023-07-31",
+          "path": "blog/gonew",
+          "desc": "`gonew` for scaffolding"
+        },
+        {
+          "url": "https://go.dev/blog/slog",
+          "title": "Structured Logging with slog",
+          "date": "2023-08-22",
+          "path": "blog/slog",
+          "desc": "The new standard logging library"
+        },
+        {
+          "url": "https://go.dev/blog/gopls-scalability",
+          "title": "Scaling gopls for the growing Go ecosystem",
+          "date": "2023-09-08",
+          "path": "blog/gopls-scalability",
+          "desc": "Making the language server fast"
+        },
+        {
+          "url": "https://go.dev/blog/gotelemetry",
+          "title": "Go Telemetry",
+          "date": "2024-09-03",
+          "path": "blog/gotelemetry",
+          "desc": "Opt-in usage analytics for Go tools"
+        },
+        {
+          "url": "https://go.dev/blog/gofix",
+          "title": "Using go fix to modernize Go code",
+          "date": "2026-02-17",
+          "path": "blog/gofix",
+          "desc": "Automated code modernization"
+        }
+      ]
+    },
+    {
+      "label": "Blog: Standard Library Deep Dives",
+      "format": "blog",
+      "items": [
+        {
+          "url": "https://go.dev/blog/json",
+          "title": "JSON and Go",
+          "date": "2011-01-25",
+          "path": "blog/json",
+          "desc": "Encoding and decoding JSON"
+        },
+        {
+          "url": "https://go.dev/blog/cgo",
+          "title": "C? Go? Cgo!",
+          "date": "2011-03-17",
+          "path": "blog/cgo",
+          "desc": "Calling C code from Go"
+        },
+        {
+          "url": "https://go.dev/blog/gob",
+          "title": "Gobs of data",
+          "date": "2011-03-24",
+          "path": "blog/gob",
+          "desc": "Go's binary serialization format"
+        },
+        {
+          "url": "https://go.dev/blog/image",
+          "title": "The Go image package",
+          "date": "2011-09-21",
+          "path": "blog/image",
+          "desc": "Working with images"
+        },
+        {
+          "url": "https://go.dev/blog/image-draw",
+          "title": "The Go image/draw package",
+          "date": "2011-09-29",
+          "path": "blog/image-draw",
+          "desc": "Compositing images"
+        },
+        {
+          "url": "https://go.dev/blog/h2push",
+          "title": "HTTP/2 Server Push",
+          "date": "2017-03-24",
+          "path": "blog/h2push",
+          "desc": "Server push in net/http"
+        },
+        {
+          "url": "https://go.dev/blog/protobuf-apiv2",
+          "title": "A new Go API for Protocol Buffers",
+          "date": "2020-03-02",
+          "path": "blog/protobuf-apiv2",
+          "desc": "The protobuf v2 API"
+        },
+        {
+          "url": "https://go.dev/blog/routing-enhancements",
+          "title": "Routing Enhancements for Go 1.22",
+          "date": "2024-02-13",
+          "path": "blog/routing-enhancements",
+          "desc": "Pattern matching in the standard mux"
+        },
+        {
+          "url": "https://go.dev/blog/randv2",
+          "title": "Evolving the Standard Library with math/rand/v2",
+          "date": "2024-05-01",
+          "path": "blog/randv2",
+          "desc": "Modernizing random number generation"
+        },
+        {
+          "url": "https://go.dev/blog/range-functions",
+          "title": "Range Over Function Types",
+          "date": "2024-08-20",
+          "path": "blog/range-functions",
+          "desc": "Iterator protocol in Go 1.23"
+        },
+        {
+          "url": "https://go.dev/blog/unique",
+          "title": "New unique package",
+          "date": "2024-08-27",
+          "path": "blog/unique",
+          "desc": "Value interning for efficiency"
+        },
+        {
+          "url": "https://go.dev/blog/llmpowered",
+          "title": "Building LLM-powered applications in Go",
+          "date": "2024-09-12",
+          "path": "blog/llmpowered",
+          "desc": "Go for AI applications"
+        },
+        {
+          "url": "https://go.dev/blog/protobuf-opaque",
+          "title": "Go Protobuf: The new Opaque API",
+          "date": "2024-12-16",
+          "path": "blog/protobuf-opaque",
+          "desc": "Next-gen protobuf performance"
+        },
+        {
+          "url": "https://go.dev/blog/jsonv2-exp",
+          "title": "A new experimental Go API for JSON",
+          "date": "2025-09-09",
+          "path": "blog/jsonv2-exp",
+          "desc": "The v2 JSON API"
+        }
+      ]
+    },
+    {
+      "label": "Blog: WebAssembly",
+      "format": "blog",
+      "items": [
+        {
+          "url": "https://go.dev/blog/wasi",
+          "title": "WASI support in Go",
+          "date": "2023-09-13",
+          "path": "blog/wasi",
+          "desc": "Running Go in WebAssembly runtimes"
+        },
+        {
+          "url": "https://go.dev/blog/wasmexport",
+          "title": "Extensible Wasm Applications with Go",
+          "date": "2025-02-13",
+          "path": "blog/wasmexport",
+          "desc": "Exporting Go functions to Wasm"
+        }
+      ]
+    },
+    {
+      "label": "Blog: Modules & Versioning",
+      "description": "The evolution of Go's dependency management.",
+      "format": "blog",
+      "items": [
+        {
+          "url": "https://go.dev/blog/versioning-proposal",
+          "title": "A Proposal for Package Versioning in Go",
+          "date": "2018-03-26",
+          "path": "blog/versioning-proposal",
+          "desc": "The original vgo proposal"
+        },
+        {
+          "url": "https://go.dev/blog/modules2019",
+          "title": "Go Modules in 2019",
+          "date": "2018-12-19",
+          "path": "blog/modules2019",
+          "desc": "State of the module ecosystem"
+        },
+        {
+          "url": "https://go.dev/blog/using-go-modules",
+          "title": "Using Go Modules",
+          "date": "2019-03-19",
+          "path": "blog/using-go-modules",
+          "desc": "Getting started with modules"
+        },
+        {
+          "url": "https://go.dev/blog/experiment",
+          "title": "Experiment, Simplify, Ship",
+          "date": "2019-08-01",
+          "path": "blog/experiment",
+          "desc": "The design process behind modules"
+        },
+        {
+          "url": "https://go.dev/blog/migrating-to-go-modules",
+          "title": "Migrating to Go Modules",
+          "date": "2019-08-21",
+          "path": "blog/migrating-to-go-modules",
+          "desc": "Moving from GOPATH"
+        },
+        {
+          "url": "https://go.dev/blog/module-mirror-launch",
+          "title": "Module Mirror and Checksum Database Launched",
+          "date": "2019-08-29",
+          "path": "blog/module-mirror-launch",
+          "desc": "proxy.golang.org and sum.golang.org"
+        },
+        {
+          "url": "https://go.dev/blog/publishing-go-modules",
+          "title": "Publishing Go Modules",
+          "date": "2019-09-26",
+          "path": "blog/publishing-go-modules",
+          "desc": "Making modules available"
+        },
+        {
+          "url": "https://go.dev/blog/v2-go-modules",
+          "title": "Go Modules: v2 and Beyond",
+          "date": "2019-11-07",
+          "path": "blog/v2-go-modules",
+          "desc": "Major version handling"
+        },
+        {
+          "url": "https://go.dev/blog/module-compatibility",
+          "title": "Keeping Your Modules Compatible",
+          "date": "2020-07-07",
+          "path": "blog/module-compatibility",
+          "desc": "API evolution guidelines"
+        },
+        {
+          "url": "https://go.dev/blog/go116-module-changes",
+          "title": "New module changes in Go 1.16",
+          "date": "2021-02-18",
+          "path": "blog/go116-module-changes",
+          "desc": "Modules on by default"
+        },
+        {
+          "url": "https://go.dev/blog/compat",
+          "title": "Backward Compatibility, Go 1.21, and Go 2",
+          "date": "2023-08-14",
+          "path": "blog/compat",
+          "desc": "The compatibility promise"
+        },
+        {
+          "url": "https://go.dev/blog/toolchain",
+          "title": "Forward Compatibility and Toolchain Management",
+          "date": "2023-08-14",
+          "path": "blog/toolchain",
+          "desc": "Automatic toolchain downloads"
+        }
+      ]
+    },
+    {
+      "label": "Blog: Community & Ecosystem",
+      "format": "blog",
+      "items": [
+        {
+          "url": "https://go.dev/blog/first-go-program",
+          "title": "The first Go program",
+          "date": "2013-07-18",
+          "path": "blog/first-go-program",
+          "desc": "Where it all started"
+        },
+        {
+          "url": "https://go.dev/blog/gopher",
+          "title": "The Go Gopher",
+          "date": "2014-03-24",
+          "path": "blog/gopher",
+          "desc": "The story behind the mascot"
+        },
+        {
+          "url": "https://go.dev/blog/docker",
+          "title": "Deploying Go servers with Docker",
+          "date": "2014-09-26",
+          "path": "blog/docker",
+          "desc": "Containerizing Go apps"
+        },
+        {
+          "url": "https://go.dev/blog/open-source",
+          "title": "Go, Open Source, Community",
+          "date": "2015-07-08",
+          "path": "blog/open-source",
+          "desc": "Go's open-source philosophy"
+        },
+        {
+          "url": "https://go.dev/blog/toward-go2",
+          "title": "Toward Go 2",
+          "date": "2017-07-13",
+          "path": "blog/toward-go2",
+          "desc": "Russ Cox on the future of Go"
+        },
+        {
+          "url": "https://go.dev/blog/hello-china",
+          "title": "Hello, 中国!",
+          "date": "2018-01-22",
+          "path": "blog/hello-china",
+          "desc": "Go documentation in Chinese"
+        },
+        {
+          "url": "https://go.dev/blog/go-cloud",
+          "title": "Portable Cloud Programming with Go Cloud",
+          "date": "2018-07-24",
+          "path": "blog/go-cloud",
+          "desc": "Cloud abstraction libraries"
+        },
+        {
+          "url": "https://go.dev/blog/go2draft",
+          "title": "Go 2 Draft Designs",
+          "date": "2018-08-28",
+          "path": "blog/go2draft",
+          "desc": "Error handling, generics, error values drafts"
+        },
+        {
+          "url": "https://go.dev/blog/wire",
+          "title": "Compile-time Dependency Injection With Go Cloud's Wire",
+          "date": "2018-10-09",
+          "path": "blog/wire",
+          "desc": "DI without reflection"
+        },
+        {
+          "url": "https://go.dev/blog/go2-here-we-come",
+          "title": "Go 2, here we come!",
+          "date": "2018-11-29",
+          "path": "blog/go2-here-we-come",
+          "desc": "Process for Go 2 proposals"
+        },
+        {
+          "url": "https://go.dev/blog/go2-next-steps",
+          "title": "Next steps toward Go 2",
+          "date": "2019-06-26",
+          "path": "blog/go2-next-steps",
+          "desc": "Evaluating proposals"
+        },
+        {
+          "url": "https://go.dev/blog/go.dev",
+          "title": "Go.dev: a new hub for Go developers",
+          "date": "2019-11-13",
+          "path": "blog/go.dev",
+          "desc": "Launch of go.dev"
+        },
+        {
+          "url": "https://go.dev/blog/pandemic",
+          "title": "Go, the Go Community, and the Pandemic",
+          "date": "2020-03-25",
+          "path": "blog/pandemic",
+          "desc": "2020 and the community"
+        },
+        {
+          "url": "https://go.dev/blog/ports",
+          "title": "Go on ARM and Beyond",
+          "date": "2020-12-17",
+          "path": "blog/ports",
+          "desc": "Platform support story"
+        },
+        {
+          "url": "https://go.dev/blog/stackoverflow",
+          "title": "The Go Collective on Stack Overflow",
+          "date": "2021-06-23",
+          "path": "blog/stackoverflow",
+          "desc": "Community Q&A"
+        }
+      ]
+    },
+    {
+      "label": "Blog: Release Announcements",
+      "description": "Every major Go release, from the beginning.",
+      "format": "release-table",
+      "items": [
+        {
+          "url": "https://go.dev/blog/go1.26",
+          "title": "Go 1.26 is released",
+          "version": "Go 1.26",
+          "date_display": "2026-02",
+          "path": "blog/go1.26"
+        },
+        {
+          "url": "https://go.dev/blog/go1.25",
+          "title": "Go 1.25 is released",
+          "version": "Go 1.25",
+          "date_display": "2025-08",
+          "path": "blog/go1.25"
+        },
+        {
+          "url": "https://go.dev/blog/go1.24",
+          "title": "Go 1.24 is released!",
+          "version": "Go 1.24",
+          "date_display": "2025-02",
+          "path": "blog/go1.24"
+        },
+        {
+          "url": "https://go.dev/blog/go1.23",
+          "title": "Go 1.23 is released",
+          "version": "Go 1.23",
+          "date_display": "2024-08",
+          "path": "blog/go1.23"
+        },
+        {
+          "url": "https://go.dev/blog/go1.22",
+          "title": "Go 1.22 is released!",
+          "version": "Go 1.22",
+          "date_display": "2024-02",
+          "path": "blog/go1.22"
+        },
+        {
+          "url": "https://go.dev/blog/go1.21",
+          "title": "Go 1.21 is released!",
+          "version": "Go 1.21",
+          "date_display": "2023-08",
+          "path": "blog/go1.21"
+        },
+        {
+          "url": "https://go.dev/blog/go1.20",
+          "title": "Go 1.20 is released!",
+          "version": "Go 1.20",
+          "date_display": "2023-02",
+          "path": "blog/go1.20"
+        },
+        {
+          "url": "https://go.dev/blog/go1.19",
+          "title": "Go 1.19 is released!",
+          "version": "Go 1.19",
+          "date_display": "2022-08",
+          "path": "blog/go1.19"
+        },
+        {
+          "url": "https://go.dev/blog/go1.18",
+          "title": "Go 1.18 is released!",
+          "version": "Go 1.18",
+          "date_display": "2022-03",
+          "path": "blog/go1.18"
+        },
+        {
+          "url": "https://go.dev/blog/go1.17",
+          "title": "Go 1.17 is released",
+          "version": "Go 1.17",
+          "date_display": "2021-08",
+          "path": "blog/go1.17"
+        },
+        {
+          "url": "https://go.dev/blog/go1.16",
+          "title": "Go 1.16 is released",
+          "version": "Go 1.16",
+          "date_display": "2021-02",
+          "path": "blog/go1.16"
+        },
+        {
+          "url": "https://go.dev/blog/go1.15",
+          "title": "Go 1.15 is released",
+          "version": "Go 1.15",
+          "date_display": "2020-08",
+          "path": "blog/go1.15"
+        },
+        {
+          "url": "https://go.dev/blog/go1.14",
+          "title": "Go 1.14 is released",
+          "version": "Go 1.14",
+          "date_display": "2020-02",
+          "path": "blog/go1.14"
+        },
+        {
+          "url": "https://go.dev/blog/go1.13",
+          "title": "Go 1.13 is released",
+          "version": "Go 1.13",
+          "date_display": "2019-09",
+          "path": "blog/go1.13"
+        },
+        {
+          "url": "https://go.dev/blog/go1.12",
+          "title": "Go 1.12 is released",
+          "version": "Go 1.12",
+          "date_display": "2019-02",
+          "path": "blog/go1.12"
+        },
+        {
+          "url": "https://go.dev/blog/go1.11",
+          "title": "Go 1.11 is released",
+          "version": "Go 1.11",
+          "date_display": "2018-08",
+          "path": "blog/go1.11"
+        },
+        {
+          "url": "https://go.dev/blog/go1.10",
+          "title": "Go 1.10 is released",
+          "version": "Go 1.10",
+          "date_display": "2018-02",
+          "path": "blog/go1.10"
+        },
+        {
+          "url": "https://go.dev/blog/go1.9",
+          "title": "Go 1.9 is released",
+          "version": "Go 1.9",
+          "date_display": "2017-08",
+          "path": "blog/go1.9"
+        },
+        {
+          "url": "https://go.dev/blog/go1.8",
+          "title": "Go 1.8 is released",
+          "version": "Go 1.8",
+          "date_display": "2017-02",
+          "path": "blog/go1.8"
+        },
+        {
+          "url": "https://go.dev/blog/go1.7",
+          "title": "Go 1.7 is released",
+          "version": "Go 1.7",
+          "date_display": "2016-08",
+          "path": "blog/go1.7"
+        },
+        {
+          "url": "https://go.dev/blog/go1.6",
+          "title": "Go 1.6 is released",
+          "version": "Go 1.6",
+          "date_display": "2016-02",
+          "path": "blog/go1.6"
+        },
+        {
+          "url": "https://go.dev/blog/go1.5",
+          "title": "Go 1.5 is released",
+          "version": "Go 1.5",
+          "date_display": "2015-08",
+          "path": "blog/go1.5"
+        },
+        {
+          "url": "https://go.dev/blog/go1.4",
+          "title": "Go 1.4 is released",
+          "version": "Go 1.4",
+          "date_display": "2014-12",
+          "path": "blog/go1.4"
+        },
+        {
+          "url": "https://go.dev/blog/go1.3",
+          "title": "Go 1.3 is released",
+          "version": "Go 1.3",
+          "date_display": "2014-06",
+          "path": "blog/go1.3"
+        },
+        {
+          "url": "https://go.dev/blog/go1.2",
+          "title": "Go 1.2 is released",
+          "version": "Go 1.2",
+          "date_display": "2013-12",
+          "path": "blog/go1.2"
+        },
+        {
+          "url": "https://go.dev/blog/go1.1",
+          "title": "Go 1.1 is released",
+          "version": "Go 1.1",
+          "date_display": "2013-05",
+          "path": "blog/go1.1"
+        },
+        {
+          "url": "https://go.dev/blog/go1",
+          "title": "Go version 1 is released",
+          "version": "Go 1.0",
+          "date_display": "2012-03",
+          "path": "blog/go1"
+        }
+      ],
+      "footer": "Detailed release notes for each version are at [go.dev/doc/devel/release](https://go.dev/doc/devel/release)."
+    },
+    {
+      "label": "Blog: History & Milestones",
+      "description": "The anniversary posts are genuinely fun reads.",
+      "format": "blog",
+      "items": [
+        {
+          "url": "https://go.dev/blog/1year",
+          "title": "Go: one year ago today",
+          "date": "2010-11-10",
+          "path": "blog/1year"
+        },
+        {
+          "url": "https://go.dev/blog/2years",
+          "title": "Go turns two",
+          "date": "2011-11-10",
+          "path": "blog/2years"
+        },
+        {
+          "url": "https://go.dev/blog/3years",
+          "title": "Go turns three",
+          "date": "2012-11-10",
+          "path": "blog/3years"
+        },
+        {
+          "url": "https://go.dev/blog/4years",
+          "title": "Four years of Go",
+          "date": "2013-11-10",
+          "path": "blog/4years"
+        },
+        {
+          "url": "https://go.dev/blog/5years",
+          "title": "Half a decade with Go",
+          "date": "2014-11-10",
+          "path": "blog/5years"
+        },
+        {
+          "url": "https://go.dev/blog/6years",
+          "title": "Six years of Go",
+          "date": "2015-11-10",
+          "path": "blog/6years"
+        },
+        {
+          "url": "https://go.dev/blog/7years",
+          "title": "Seven years of Go",
+          "date": "2016-11-10",
+          "path": "blog/7years"
+        },
+        {
+          "url": "https://go.dev/blog/8years",
+          "title": "Eight years of Go",
+          "date": "2017-11-10",
+          "path": "blog/8years"
+        },
+        {
+          "url": "https://go.dev/blog/9years",
+          "title": "Nine years of Go",
+          "date": "2018-11-10",
+          "path": "blog/9years"
+        },
+        {
+          "url": "https://go.dev/blog/10years",
+          "title": "Go Turns 10",
+          "date": "2019-11-08",
+          "path": "blog/10years"
+        },
+        {
+          "url": "https://go.dev/blog/11years",
+          "title": "Eleven Years of Go",
+          "date": "2020-11-10",
+          "path": "blog/11years"
+        },
+        {
+          "url": "https://go.dev/blog/12years",
+          "title": "Twelve Years of Go",
+          "date": "2021-11-10",
+          "path": "blog/12years"
+        },
+        {
+          "url": "https://go.dev/blog/13years",
+          "title": "Thirteen Years of Go",
+          "date": "2022-11-10",
+          "path": "blog/13years"
+        },
+        {
+          "url": "https://go.dev/blog/14years",
+          "title": "Fourteen Years of Go",
+          "date": "2023-11-10",
+          "path": "blog/14years"
+        },
+        {
+          "url": "https://go.dev/blog/15years",
+          "title": "Go Turns 15",
+          "date": "2024-11-11",
+          "path": "blog/15years"
+        },
+        {
+          "url": "https://go.dev/blog/16years",
+          "title": "Go's Sweet 16",
+          "date": "2025-11-14",
+          "path": "blog/16years"
+        }
+      ]
+    },
+    {
+      "label": "Blog: Developer Surveys",
+      "description": "What Go developers think, want, and struggle with.",
+      "format": "blog",
+      "toc": false,
+      "items": [
+        {
+          "url": "https://go.dev/blog/survey2016-results",
+          "title": "Go 2016 Survey Results",
+          "date": "2017-03-06",
+          "path": "blog/survey2016-results"
+        },
+        {
+          "url": "https://go.dev/blog/survey2017-results",
+          "title": "Go 2017 Survey Results",
+          "date": "2018-02-26",
+          "path": "blog/survey2017-results"
+        },
+        {
+          "url": "https://go.dev/blog/survey2018-results",
+          "title": "Go 2018 Survey Results",
+          "date": "2019-03-28",
+          "path": "blog/survey2018-results"
+        },
+        {
+          "url": "https://go.dev/blog/survey2019-results",
+          "title": "Go Developer Survey 2019 Results",
+          "date": "2020-04-20",
+          "path": "blog/survey2019-results"
+        },
+        {
+          "url": "https://go.dev/blog/survey2020-results",
+          "title": "Go Developer Survey 2020 Results",
+          "date": "2021-03-09",
+          "path": "blog/survey2020-results"
+        },
+        {
+          "url": "https://go.dev/blog/survey2021-results",
+          "title": "Go Developer Survey 2021 Results",
+          "date": "2022-04-19",
+          "path": "blog/survey2021-results"
+        },
+        {
+          "url": "https://go.dev/blog/survey2022-q2-results",
+          "title": "Go Developer Survey 2022 Q2 Results",
+          "date": "2022-09-08",
+          "path": "blog/survey2022-q2-results"
+        },
+        {
+          "url": "https://go.dev/blog/survey2023-q1-results",
+          "title": "Go Developer Survey 2023 Q1 Results",
+          "date": "2023-05-11",
+          "path": "blog/survey2023-q1-results"
+        },
+        {
+          "url": "https://go.dev/blog/survey2023-h2-results",
+          "title": "Go Developer Survey 2023 H2 Results",
+          "date": "2023-12-05",
+          "path": "blog/survey2023-h2-results"
+        },
+        {
+          "url": "https://go.dev/blog/survey2024-h1-results",
+          "title": "Go Developer Survey 2024 H1 Results",
+          "date": "2024-4-09",
+          "path": "blog/survey2024-h1-results"
+        },
+        {
+          "url": "https://go.dev/blog/survey2024-h2-results",
+          "title": "Go Developer Survey 2024 H2 Results",
+          "date": "2024-12-20",
+          "path": "blog/survey2024-h2-results"
+        },
+        {
+          "url": "https://go.dev/blog/survey2025",
+          "title": "Results from the 2025 Go Developer Survey",
+          "date": "2026-01-21",
+          "path": "blog/survey2025"
+        }
+      ]
+    },
+    {
+      "label": "Case Studies",
+      "description": "Real companies, real production systems, real problems solved with Go.",
+      "format": "grouped",
+      "subsections": [
+        {
+          "label": "Cloud & Infrastructure",
+          "items": [
+            {
+              "url": "https://go.dev/solutions/google/chrome",
+              "title": "Google: Chrome",
+              "path": "solutions/google/chrome",
+              "desc": "Go in Chrome infrastructure"
+            },
+            {
+              "url": "https://go.dev/solutions/google/coredata",
+              "title": "Google: Core Data Solutions",
+              "path": "solutions/google/coredata",
+              "desc": "Data processing at scale"
+            },
+            {
+              "url": "https://go.dev/solutions/google/firebase",
+              "title": "Google: Firebase",
+              "path": "solutions/google/firebase",
+              "desc": "Backend services for Firebase"
+            },
+            {
+              "url": "https://go.dev/solutions/google/sitereliability",
+              "title": "Google: Site Reliability",
+              "path": "solutions/google/sitereliability",
+              "desc": "SRE tooling in Go"
+            },
+            {
+              "url": "https://go.dev/solutions/cloudflare",
+              "title": "Cloudflare",
+              "path": "solutions/cloudflare",
+              "desc": "Edge computing and DNS services"
+            },
+            {
+              "url": "https://go.dev/solutions/cockroachlabs",
+              "title": "CockroachDB",
+              "path": "solutions/cockroachlabs",
+              "desc": "Distributed SQL database"
+            },
+            {
+              "url": "https://go.dev/solutions/dropbox",
+              "title": "Dropbox",
+              "path": "solutions/dropbox",
+              "desc": "Open sourcing Go libraries"
+            }
+          ]
+        },
+        {
+          "label": "Fintech & Payments",
+          "items": [
+            {
+              "url": "https://go.dev/solutions/americanexpress",
+              "title": "American Express",
+              "path": "solutions/americanexpress",
+              "desc": "Payments and rewards"
+            },
+            {
+              "url": "https://go.dev/solutions/paypal",
+              "title": "PayPal",
+              "path": "solutions/paypal",
+              "desc": "Modernizing and scaling payment systems"
+            },
+            {
+              "url": "https://go.dev/solutions/capital-one",
+              "title": "Capital One",
+              "path": "solutions/capital-one",
+              "desc": "Banking infrastructure"
+            },
+            {
+              "url": "https://go.dev/solutions/mercadolibre",
+              "title": "MercadoLibre",
+              "path": "solutions/mercadolibre",
+              "desc": "Latin America's largest e-commerce"
+            },
+            {
+              "url": "https://go.dev/solutions/curve",
+              "title": "Curve",
+              "path": "solutions/curve",
+              "desc": "Fintech card platform"
+            }
+          ]
+        },
+        {
+          "label": "Consumer & Social",
+          "items": [
+            {
+              "url": "https://go.dev/solutions/x",
+              "title": "X (Twitter)",
+              "path": "solutions/x",
+              "desc": "5 billion sessions a day"
+            },
+            {
+              "url": "https://go.dev/solutions/netflix",
+              "title": "Netflix",
+              "path": "solutions/netflix",
+              "desc": "Streaming infrastructure"
+            },
+            {
+              "url": "https://go.dev/solutions/twitch",
+              "title": "Twitch",
+              "path": "solutions/twitch",
+              "desc": "Live streaming platform"
+            },
+            {
+              "url": "https://go.dev/solutions/uber",
+              "title": "Uber",
+              "path": "solutions/uber",
+              "desc": "GPU-powered analytics engine"
+            },
+            {
+              "url": "https://go.dev/solutions/bitly",
+              "title": "Bitly",
+              "path": "solutions/bitly",
+              "desc": "URL shortening at scale"
+            },
+            {
+              "url": "https://go.dev/solutions/monzo",
+              "title": "Monzo",
+              "path": "solutions/monzo",
+              "desc": "Digital banking"
+            }
+          ]
+        },
+        {
+          "label": "Enterprise & E-commerce",
+          "items": [
+            {
+              "url": "https://go.dev/solutions/microsoft",
+              "title": "Microsoft",
+              "path": "solutions/microsoft",
+              "desc": "Azure and internal services"
+            },
+            {
+              "url": "https://go.dev/solutions/salesforce",
+              "title": "Salesforce",
+              "path": "solutions/salesforce",
+              "desc": "CRM platform services"
+            },
+            {
+              "url": "https://go.dev/solutions/allegro",
+              "title": "Allegro",
+              "path": "solutions/allegro",
+              "desc": "E-commerce marketplace"
+            },
+            {
+              "url": "https://go.dev/solutions/trivago",
+              "title": "Trivago",
+              "path": "solutions/trivago",
+              "desc": "Hotel search platform"
+            },
+            {
+              "url": "https://go.dev/solutions/sixt",
+              "title": "SIXT",
+              "path": "solutions/sixt",
+              "desc": "Car rental technology"
+            },
+            {
+              "url": "https://go.dev/solutions/stream",
+              "title": "Stream",
+              "path": "solutions/stream",
+              "desc": "Activity feeds and chat API"
+            }
+          ]
+        },
+        {
+          "label": "Gaming",
+          "items": [
+            {
+              "url": "https://go.dev/solutions/riotgames",
+              "title": "Riot Games",
+              "path": "solutions/riotgames",
+              "desc": "Game infrastructure"
+            },
+            {
+              "url": "https://go.dev/solutions/wildlifestudios",
+              "title": "Wildlife Studios",
+              "path": "solutions/wildlifestudios",
+              "desc": "Mobile game backends"
+            }
+          ]
+        },
+        {
+          "label": "Other",
+          "items": [
+            {
+              "url": "https://go.dev/solutions/bytedance",
+              "title": "ByteDance",
+              "path": "solutions/bytedance",
+              "desc": "TikTok parent company"
+            },
+            {
+              "url": "https://go.dev/solutions/facebook",
+              "title": "Facebook / Meta",
+              "path": "solutions/facebook",
+              "desc": "Internal Go usage"
+            },
+            {
+              "url": "https://go.dev/solutions/armut",
+              "title": "Armut",
+              "path": "solutions/armut",
+              "desc": "Local services marketplace"
+            }
+          ]
+        },
+        {
+          "label": "Use Cases Overview",
+          "items": [
+            {
+              "url": "https://go.dev/solutions/",
+              "title": "Why Go",
+              "path": "solutions",
+              "desc": "General overview"
+            },
+            {
+              "url": "https://go.dev/solutions/cloud",
+              "title": "Go for Cloud & Network Services",
+              "path": "solutions/cloud",
+              "desc": "Cloud-native development"
+            },
+            {
+              "url": "https://go.dev/solutions/webdev",
+              "title": "Go for Web Development",
+              "path": "solutions/webdev",
+              "desc": "Web services and APIs"
+            },
+            {
+              "url": "https://go.dev/solutions/clis",
+              "title": "Go for Command-line Interfaces",
+              "path": "solutions/clis",
+              "desc": "CLI tooling"
+            },
+            {
+              "url": "https://go.dev/solutions/devops",
+              "title": "Go for DevOps & SRE",
+              "path": "solutions/devops",
+              "desc": "Operations and reliability"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Documentation",
+      "format": "grouped",
+      "subsections": [
+        {
+          "label": "Database Access",
+          "items": [
+            {
+              "url": "https://go.dev/doc/database/",
+              "title": "Accessing relational databases",
+              "path": "doc/database",
+              "desc": "Overview and getting started"
+            },
+            {
+              "url": "https://go.dev/doc/database/open-handle",
+              "title": "Opening a database handle",
+              "path": "doc/database/open-handle"
+            },
+            {
+              "url": "https://go.dev/doc/database/change-data",
+              "title": "Executing SQL statements",
+              "path": "doc/database/change-data"
+            },
+            {
+              "url": "https://go.dev/doc/database/querying",
+              "title": "Querying for data",
+              "path": "doc/database/querying"
+            },
+            {
+              "url": "https://go.dev/doc/database/prepared-statements",
+              "title": "Using prepared statements",
+              "path": "doc/database/prepared-statements"
+            },
+            {
+              "url": "https://go.dev/doc/database/execute-transactions",
+              "title": "Executing transactions",
+              "path": "doc/database/execute-transactions"
+            },
+            {
+              "url": "https://go.dev/doc/database/cancel-operations",
+              "title": "Cancelling in-progress operations",
+              "path": "doc/database/cancel-operations"
+            },
+            {
+              "url": "https://go.dev/doc/database/manage-connections",
+              "title": "Managing connections",
+              "path": "doc/database/manage-connections"
+            },
+            {
+              "url": "https://go.dev/doc/database/sql-injection",
+              "title": "Avoiding SQL injection risk",
+              "path": "doc/database/sql-injection"
+            }
+          ]
+        },
+        {
+          "label": "Security",
+          "items": [
+            {
+              "url": "https://go.dev/doc/security/best-practices",
+              "title": "Security Best Practices",
+              "path": "doc/security/best-practices"
+            },
+            {
+              "url": "https://go.dev/doc/security/fips140",
+              "title": "FIPS 140-3 Compliance",
+              "path": "doc/security/fips140"
+            },
+            {
+              "url": "https://go.dev/doc/security/policy",
+              "title": "Go Security Policy",
+              "path": "doc/security/policy"
+            },
+            {
+              "url": "https://go.dev/doc/security/fuzz/",
+              "title": "Go Fuzzing",
+              "path": "doc/security/fuzz"
+            },
+            {
+              "url": "https://go.dev/doc/security/vuln/",
+              "title": "Go Vulnerability Management",
+              "path": "doc/security/vuln"
+            },
+            {
+              "url": "https://go.dev/doc/security/vuln/database",
+              "title": "Go Vulnerability Database",
+              "path": "doc/security/vuln/database"
+            },
+            {
+              "url": "https://go.dev/doc/security/vuln/cna",
+              "title": "Go CNA Policy",
+              "path": "doc/security/vuln/cna"
+            }
+          ]
+        },
+        {
+          "label": "Build & Tools",
+          "items": [
+            {
+              "url": "https://go.dev/doc/build-cover",
+              "title": "Coverage profiling for integration tests",
+              "path": "doc/build-cover"
+            },
+            {
+              "url": "https://go.dev/doc/pgo",
+              "title": "Profile-guided optimization",
+              "path": "doc/pgo"
+            },
+            {
+              "url": "https://go.dev/doc/toolchain",
+              "title": "Go Toolchains",
+              "path": "doc/toolchain"
+            },
+            {
+              "url": "https://go.dev/doc/telemetry",
+              "title": "Go Telemetry",
+              "path": "doc/telemetry"
+            },
+            {
+              "url": "https://go.dev/gopls/doc/settings",
+              "title": "Gopls settings",
+              "path": "gopls/doc/settings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "A Tour of Go",
+      "description": "The interactive tour at [go.dev/tour](https://go.dev/tour/). You can do it all from your browser, no install needed.",
+      "format": "raw",
+      "subsections": [
+        {
+          "label": "1. [Welcome](https://go.dev/tour/welcome/1)",
+          "lines": [
+            "- [Hello, World](https://go.dev/tour/welcome/1) - Your first Go program",
+            "- [Go local](https://go.dev/tour/welcome/3) - Installing Go on your machine"
+          ]
+        },
+        {
+          "label": "2. [Basics](https://go.dev/tour/basics/1) - Packages, variables, and functions",
+          "lines": [
+            "- [Packages](https://go.dev/tour/basics/1), [Imports](https://go.dev/tour/basics/2), [Exported names](https://go.dev/tour/basics/3)",
+            "- [Functions](https://go.dev/tour/basics/4), [Multiple results](https://go.dev/tour/basics/6), [Named return values](https://go.dev/tour/basics/7)",
+            "- [Variables](https://go.dev/tour/basics/8), [Short variable declarations](https://go.dev/tour/basics/10)",
+            "- [Basic types](https://go.dev/tour/basics/11), [Zero values](https://go.dev/tour/basics/12), [Type conversions](https://go.dev/tour/basics/13), [Type inference](https://go.dev/tour/basics/14)",
+            "- [Constants](https://go.dev/tour/basics/15), [Numeric constants](https://go.dev/tour/basics/16)"
+          ]
+        },
+        {
+          "label": "3. [Flow control](https://go.dev/tour/flowcontrol/1) - for, if, switch, defer",
+          "lines": [
+            "- [For](https://go.dev/tour/flowcontrol/1), [For is Go's \"while\"](https://go.dev/tour/flowcontrol/3), [Forever](https://go.dev/tour/flowcontrol/4)",
+            "- [If](https://go.dev/tour/flowcontrol/5), [If with short statement](https://go.dev/tour/flowcontrol/6), [If and else](https://go.dev/tour/flowcontrol/7)",
+            "- [Exercise: Loops and Functions](https://go.dev/tour/flowcontrol/8)",
+            "- [Switch](https://go.dev/tour/flowcontrol/9), [Switch with no condition](https://go.dev/tour/flowcontrol/11)",
+            "- [Defer](https://go.dev/tour/flowcontrol/12), [Stacking defers](https://go.dev/tour/flowcontrol/13)"
+          ]
+        },
+        {
+          "label": "4. [More types](https://go.dev/tour/moretypes/1) - Structs, slices, and maps",
+          "lines": [
+            "- [Pointers](https://go.dev/tour/moretypes/1), [Structs](https://go.dev/tour/moretypes/2), [Struct fields](https://go.dev/tour/moretypes/3), [Struct literals](https://go.dev/tour/moretypes/5)",
+            "- [Arrays](https://go.dev/tour/moretypes/6), [Slices](https://go.dev/tour/moretypes/7), [Slice literals](https://go.dev/tour/moretypes/9), [Slice length and capacity](https://go.dev/tour/moretypes/11), [Making slices](https://go.dev/tour/moretypes/13), [Appending to a slice](https://go.dev/tour/moretypes/15)",
+            "- [Exercise: Slices](https://go.dev/tour/moretypes/18)",
+            "- [Maps](https://go.dev/tour/moretypes/19), [Map literals](https://go.dev/tour/moretypes/20), [Mutating maps](https://go.dev/tour/moretypes/22)",
+            "- [Exercise: Maps](https://go.dev/tour/moretypes/23)",
+            "- [Function values](https://go.dev/tour/moretypes/24), [Function closures](https://go.dev/tour/moretypes/25)",
+            "- [Exercise: Fibonacci closure](https://go.dev/tour/moretypes/26)"
+          ]
+        },
+        {
+          "label": "5. [Methods and interfaces](https://go.dev/tour/methods/1)",
+          "lines": [
+            "- [Methods](https://go.dev/tour/methods/1), [Pointer receivers](https://go.dev/tour/methods/4), [Choosing a value or pointer receiver](https://go.dev/tour/methods/8)",
+            "- [Interfaces](https://go.dev/tour/methods/9), [Interfaces are implemented implicitly](https://go.dev/tour/methods/10), [Interface values](https://go.dev/tour/methods/11), [The empty interface](https://go.dev/tour/methods/14)",
+            "- [Type assertions](https://go.dev/tour/methods/15), [Type switches](https://go.dev/tour/methods/16)",
+            "- [Stringers](https://go.dev/tour/methods/17), [Exercise: Stringers](https://go.dev/tour/methods/18)",
+            "- [Errors](https://go.dev/tour/methods/19), [Exercise: Errors](https://go.dev/tour/methods/20)",
+            "- [Readers](https://go.dev/tour/methods/21), [Exercise: Readers](https://go.dev/tour/methods/22), [Exercise: rot13Reader](https://go.dev/tour/methods/23)",
+            "- [Images](https://go.dev/tour/methods/24), [Exercise: Images](https://go.dev/tour/methods/25)"
+          ]
+        },
+        {
+          "label": "6. [Generics](https://go.dev/tour/generics/1)",
+          "lines": [
+            "- [Type parameters](https://go.dev/tour/generics/1)",
+            "- [Generic types](https://go.dev/tour/generics/2)"
+          ]
+        },
+        {
+          "label": "7. [Concurrency](https://go.dev/tour/concurrency/1)",
+          "lines": [
+            "- [Goroutines](https://go.dev/tour/concurrency/1), [Channels](https://go.dev/tour/concurrency/2), [Buffered channels](https://go.dev/tour/concurrency/3)",
+            "- [Range and close](https://go.dev/tour/concurrency/4), [Select](https://go.dev/tour/concurrency/5), [Default selection](https://go.dev/tour/concurrency/6)",
+            "- [Exercise: Equivalent Binary Trees](https://go.dev/tour/concurrency/7)",
+            "- [sync.Mutex](https://go.dev/tour/concurrency/9)",
+            "- [Exercise: Web Crawler](https://go.dev/tour/concurrency/10)"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Talks & Presentations",
+      "description": "Slide decks and presentations from Go team members at conferences and events. All available at [go.dev/talks](https://go.dev/talks/).",
+      "format": "grouped",
+      "separator": " — ",
+      "space_after_sub_header": true,
+      "subsections": [
+        {
+          "label": "2010",
+          "items": [
+            {
+              "url": "https://go.dev/talks/2010/go_talk-20100112.html",
+              "title": "Go",
+              "path": "talks/2010/go_talk-20100112.html",
+              "desc": "January 12, 2010"
+            },
+            {
+              "url": "https://go.dev/talks/2010/go_talk-20100121.html",
+              "title": "Go, Networked",
+              "path": "talks/2010/go_talk-20100121.html",
+              "desc": "January 21, 2010"
+            },
+            {
+              "url": "https://go.dev/talks/2010/go_talk-20100323.html",
+              "title": "Go Tech Talk",
+              "path": "talks/2010/go_talk-20100323.html",
+              "desc": "March 23, 2010"
+            }
+          ]
+        },
+        {
+          "label": "2011",
+          "items": [
+            {
+              "url": "https://go.dev/talks/2011/lex.slide",
+              "title": "Lexical Scanning in Go",
+              "path": "talks/2011/lex.slide",
+              "desc": "Rob Pike on writing a lexer by hand"
+            }
+          ]
+        },
+        {
+          "label": "2012",
+          "items": [
+            {
+              "url": "https://go.dev/talks/2012/waza.slide",
+              "title": "Concurrency is not Parallelism",
+              "path": "talks/2012/waza.slide",
+              "desc": "Rob Pike's classic on the distinction"
+            },
+            {
+              "url": "https://go.dev/talks/2012/concurrency.slide",
+              "title": "Go Concurrency Patterns",
+              "path": "talks/2012/concurrency.slide",
+              "desc": "Foundational patterns with goroutines and channels"
+            },
+            {
+              "url": "https://go.dev/talks/2012/splash.slide",
+              "title": "Go at Google",
+              "path": "talks/2012/splash.slide",
+              "desc": "Language design in the service of software engineering"
+            },
+            {
+              "url": "https://go.dev/talks/2012/go1.slide",
+              "title": "The Path to Go 1",
+              "path": "talks/2012/go1.slide",
+              "desc": "How Go reached its first stable release"
+            },
+            {
+              "url": "https://go.dev/talks/2012/simple.slide",
+              "title": "Go: a simple programming environment",
+              "path": "talks/2012/simple.slide",
+              "desc": "Simplicity as a feature"
+            },
+            {
+              "url": "https://go.dev/talks/2012/chat.slide",
+              "title": "Go: code that grows with grace",
+              "path": "talks/2012/chat.slide",
+              "desc": "Building a chat system live"
+            },
+            {
+              "url": "https://go.dev/talks/2012/tutorial.slide",
+              "title": "Get started with Go",
+              "path": "talks/2012/tutorial.slide",
+              "desc": "Tutorial walkthrough"
+            },
+            {
+              "url": "https://go.dev/talks/2012/10things.slide",
+              "title": "10 things you (probably) don't know about Go",
+              "path": "talks/2012/10things.slide",
+              "desc": "Fun surprises"
+            },
+            {
+              "url": "https://go.dev/talks/2012/goforc.slide",
+              "title": "Go for C programmers",
+              "path": "talks/2012/goforc.slide",
+              "desc": "Bridging the gap from C"
+            },
+            {
+              "url": "https://go.dev/talks/2012/zen.slide",
+              "title": "Go and the Zen of Python",
+              "path": "talks/2012/zen.slide",
+              "desc": "Go through Python's lens"
+            },
+            {
+              "url": "https://go.dev/talks/2012/go-docs.slide",
+              "title": "Go docs",
+              "path": "talks/2012/go-docs.slide",
+              "desc": "Documentation tooling"
+            },
+            {
+              "url": "https://go.dev/talks/2012/insidepresent.slide",
+              "title": "Inside the \"present\" tool",
+              "path": "talks/2012/insidepresent.slide",
+              "desc": "How these slides are built"
+            }
+          ]
+        },
+        {
+          "label": "2013",
+          "items": [
+            {
+              "url": "https://go.dev/talks/2013/advconc.slide",
+              "title": "Advanced Go Concurrency Patterns",
+              "path": "talks/2013/advconc.slide",
+              "desc": "Beyond the basics: pipelines, cancellation, and more"
+            },
+            {
+              "url": "https://go.dev/talks/2013/bestpractices.slide",
+              "title": "Twelve Go Best Practices",
+              "path": "talks/2013/bestpractices.slide",
+              "desc": "Practical idioms from the Go team"
+            },
+            {
+              "url": "https://go.dev/talks/2013/distsys.slide",
+              "title": "Go, for Distributed Systems",
+              "path": "talks/2013/distsys.slide",
+              "desc": "Building distributed services"
+            },
+            {
+              "url": "https://go.dev/talks/2013/go4python.slide",
+              "title": "Go for Pythonistas",
+              "path": "talks/2013/go4python.slide",
+              "desc": "Go from a Python developer's perspective"
+            },
+            {
+              "url": "https://go.dev/talks/2013/go-sreops.slide",
+              "title": "Go Language for Ops and Site Reliability Engineering",
+              "path": "talks/2013/go-sreops.slide",
+              "desc": "Go in production operations"
+            },
+            {
+              "url": "https://go.dev/talks/2013/go1.1.slide",
+              "title": "What's new in Go 1.1",
+              "path": "talks/2013/go1.1.slide",
+              "desc": "Release highlights"
+            },
+            {
+              "url": "https://go.dev/talks/2013/highperf.slide",
+              "title": "High Performance Apps with Go on App Engine",
+              "path": "talks/2013/highperf.slide",
+              "desc": "Squeezing performance on GAE"
+            },
+            {
+              "url": "https://go.dev/talks/2013/oscon-dl.slide",
+              "title": "dl.google.com: Powered by Go",
+              "path": "talks/2013/oscon-dl.slide",
+              "desc": "Real-world Go at Google scale"
+            }
+          ]
+        },
+        {
+          "label": "2014",
+          "items": [
+            {
+              "url": "https://go.dev/talks/2014/go4gophers.slide",
+              "title": "Go for gophers",
+              "path": "talks/2014/go4gophers.slide",
+              "desc": "Deep dive for experienced Go users"
+            },
+            {
+              "url": "https://go.dev/talks/2014/go4java.slide",
+              "title": "Go for Javaneros",
+              "path": "talks/2014/go4java.slide",
+              "desc": "Go from a Java perspective"
+            },
+            {
+              "url": "https://go.dev/talks/2014/c2go.slide",
+              "title": "Go, from C to Go",
+              "path": "talks/2014/c2go.slide",
+              "desc": "Translating the Go compiler from C to Go"
+            },
+            {
+              "url": "https://go.dev/talks/2014/compiling.slide",
+              "title": "Go: Easy to Read, Hard to Compile",
+              "path": "talks/2014/compiling.slide",
+              "desc": "Compiler internals"
+            },
+            {
+              "url": "https://go.dev/talks/2014/gocon-tokyo.slide",
+              "title": "Go: 90% Perfect, 100% of the time",
+              "path": "talks/2014/gocon-tokyo.slide",
+              "desc": "GoCon Tokyo keynote"
+            },
+            {
+              "url": "https://go.dev/talks/2014/hellogophers.slide",
+              "title": "Hello, Gophers!",
+              "path": "talks/2014/hellogophers.slide",
+              "desc": "Welcome talk"
+            },
+            {
+              "url": "https://go.dev/talks/2014/names.slide",
+              "title": "What's in a name?",
+              "path": "talks/2014/names.slide",
+              "desc": "Naming conventions in Go"
+            },
+            {
+              "url": "https://go.dev/talks/2014/organizeio.slide",
+              "title": "Organizing Go code",
+              "path": "talks/2014/organizeio.slide",
+              "desc": "Package layout and project structure"
+            },
+            {
+              "url": "https://go.dev/talks/2014/playground.slide",
+              "title": "Inside the Go playground",
+              "path": "talks/2014/playground.slide",
+              "desc": "How the playground works"
+            },
+            {
+              "url": "https://go.dev/talks/2014/readability.slide",
+              "title": "When in Go, do as Gophers do",
+              "path": "talks/2014/readability.slide",
+              "desc": "Idiomatic Go code"
+            },
+            {
+              "url": "https://go.dev/talks/2014/gotham-context.slide",
+              "title": "Cancellation, Context, and Plumbing",
+              "path": "talks/2014/gotham-context.slide",
+              "desc": "Early context patterns"
+            },
+            {
+              "url": "https://go.dev/talks/2014/taste.slide",
+              "title": "A Taste of Go",
+              "path": "talks/2014/taste.slide",
+              "desc": "Quick introduction"
+            },
+            {
+              "url": "https://go.dev/talks/2014/testing.slide",
+              "title": "Testing Techniques",
+              "path": "talks/2014/testing.slide",
+              "desc": "How to test Go code effectively"
+            },
+            {
+              "url": "https://go.dev/talks/2014/hammers.slide",
+              "title": "Gophers With Hammers",
+              "path": "talks/2014/hammers.slide",
+              "desc": "Code generation and tooling"
+            },
+            {
+              "url": "https://go.dev/talks/2014/static-analysis.slide",
+              "title": "Static analysis tools",
+              "path": "talks/2014/static-analysis.slide",
+              "desc": "vet, lint, and friends"
+            },
+            {
+              "url": "https://go.dev/talks/2014/research.slide",
+              "title": "The Research Problems of Implementing Go",
+              "path": "talks/2014/research.slide",
+              "desc": "Academic challenges"
+            },
+            {
+              "url": "https://go.dev/talks/2014/research2.slide",
+              "title": "More Research Problems of Implementing Go",
+              "path": "talks/2014/research2.slide",
+              "desc": "Part two"
+            },
+            {
+              "url": "https://go.dev/talks/2014/go1.3.slide",
+              "title": "Toward Go 1.3",
+              "path": "talks/2014/go1.3.slide",
+              "desc": "Upcoming release preview"
+            },
+            {
+              "url": "https://go.dev/talks/2014/state-of-go.slide",
+              "title": "The State of Go",
+              "path": "talks/2014/state-of-go.slide",
+              "desc": "Where the project stands"
+            },
+            {
+              "url": "https://go.dev/talks/2014/state-of-the-gopher.slide",
+              "title": "The State of the Gopher",
+              "path": "talks/2014/state-of-the-gopher.slide",
+              "desc": "Community update"
+            },
+            {
+              "url": "https://go.dev/talks/2014/droidcon.slide",
+              "title": "Go on Android",
+              "path": "talks/2014/droidcon.slide",
+              "desc": "Mobile development with Go"
+            },
+            {
+              "url": "https://go.dev/talks/2014/camlistore.slide",
+              "title": "Camlistore: Android, ARM, App Engine, anywhere",
+              "path": "talks/2014/camlistore.slide",
+              "desc": "Brad Fitzpatrick's personal storage system"
+            }
+          ]
+        },
+        {
+          "label": "2015",
+          "items": [
+            {
+              "url": "https://go.dev/talks/2015/simplicity-is-complicated.slide",
+              "title": "Simplicity is Complicated",
+              "path": "talks/2015/simplicity-is-complicated.slide",
+              "desc": "Rob Pike on why simple is hard"
+            },
+            {
+              "url": "https://go.dev/talks/2015/gophercon-goevolution.slide",
+              "title": "The Evolution of Go",
+              "path": "talks/2015/gophercon-goevolution.slide",
+              "desc": "How Go's design evolved"
+            },
+            {
+              "url": "https://go.dev/talks/2015/how-go-was-made.slide",
+              "title": "How Go was made",
+              "path": "talks/2015/how-go-was-made.slide",
+              "desc": "Origin story"
+            },
+            {
+              "url": "https://go.dev/talks/2015/gogo.slide",
+              "title": "Go in Go",
+              "path": "talks/2015/gogo.slide",
+              "desc": "The self-hosting compiler"
+            },
+            {
+              "url": "https://go.dev/talks/2015/go-for-java-programmers.slide",
+              "title": "Go for Java Programmers",
+              "path": "talks/2015/go-for-java-programmers.slide",
+              "desc": "Migration guide"
+            },
+            {
+              "url": "https://go.dev/talks/2015/go4cpp.slide",
+              "title": "Go for C++ developers",
+              "path": "talks/2015/go4cpp.slide",
+              "desc": "Comparing paradigms"
+            },
+            {
+              "url": "https://go.dev/talks/2015/gophercon-go-on-mobile.slide",
+              "title": "Go on Mobile",
+              "path": "talks/2015/gophercon-go-on-mobile.slide",
+              "desc": "GopherCon mobile talk"
+            },
+            {
+              "url": "https://go.dev/talks/2015/gotham-grpc.slide",
+              "title": "gRPC Go",
+              "path": "talks/2015/gotham-grpc.slide",
+              "desc": "Introduction to gRPC in Go"
+            },
+            {
+              "url": "https://go.dev/talks/2015/json.slide",
+              "title": "JSON, interfaces, and go generate",
+              "path": "talks/2015/json.slide",
+              "desc": "Working with JSON effectively"
+            },
+            {
+              "url": "https://go.dev/talks/2015/dynamic-tools.slide",
+              "title": "Go Dynamic Tools",
+              "path": "talks/2015/dynamic-tools.slide",
+              "desc": "Race detector, profiler, and more"
+            },
+            {
+              "url": "https://go.dev/talks/2015/gofmt-en.slide",
+              "title": "The Cultural Evolution of gofmt",
+              "path": "talks/2015/gofmt-en.slide",
+              "desc": "How formatting shaped Go culture"
+            },
+            {
+              "url": "https://go.dev/talks/2015/tricks.slide",
+              "title": "Stupid Gopher Tricks",
+              "path": "talks/2015/tricks.slide",
+              "desc": "Clever (ab)uses of Go"
+            },
+            {
+              "url": "https://go.dev/talks/2015/keeping-up.slide",
+              "title": "Keeping up with the Gophers",
+              "path": "talks/2015/keeping-up.slide",
+              "desc": "Following Go's growth"
+            },
+            {
+              "url": "https://go.dev/talks/2015/state-of-go.slide",
+              "title": "The State of Go",
+              "path": "talks/2015/state-of-go.slide",
+              "desc": "February update"
+            },
+            {
+              "url": "https://go.dev/talks/2015/state-of-go-may.slide",
+              "title": "The State of Go",
+              "path": "talks/2015/state-of-go-may.slide",
+              "desc": "May update"
+            }
+          ]
+        },
+        {
+          "label": "2016",
+          "items": [
+            {
+              "url": "https://go.dev/talks/2016/asm.slide",
+              "title": "The Design of the Go Assembler",
+              "path": "talks/2016/asm.slide",
+              "desc": "Rob Pike on Go's assembler"
+            },
+            {
+              "url": "https://go.dev/talks/2016/applicative.slide",
+              "title": "Program your next server in Go",
+              "path": "talks/2016/applicative.slide",
+              "desc": "Server development"
+            },
+            {
+              "url": "https://go.dev/talks/2016/token.slide",
+              "title": "Stacks of Tokens",
+              "path": "talks/2016/token.slide",
+              "desc": "A look at Go's tokenizer"
+            },
+            {
+              "url": "https://go.dev/talks/2016/state-of-go.slide",
+              "title": "The State of Go",
+              "path": "talks/2016/state-of-go.slide",
+              "desc": "Update"
+            }
+          ]
+        },
+        {
+          "label": "2017",
+          "items": [
+            {
+              "url": "https://go.dev/talks/2017/state-of-go.slide",
+              "title": "The State of Go",
+              "path": "talks/2017/state-of-go.slide",
+              "desc": "February update"
+            },
+            {
+              "url": "https://go.dev/talks/2017/state-of-go-may.slide",
+              "title": "The State of Go",
+              "path": "talks/2017/state-of-go-may.slide",
+              "desc": "May update"
+            }
+          ]
+        },
+        {
+          "label": "2019",
+          "items": [
+            {
+              "url": "https://go.dev/talks/2019/playground-v3/playground-v3.slide",
+              "title": "Playground v3",
+              "path": "talks/2019/playground-v3/playground-v3.slide",
+              "desc": "The redesigned Go Playground"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
