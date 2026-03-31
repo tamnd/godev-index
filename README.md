@@ -2,6 +2,8 @@
 
 A curated guide to everything on [go.dev](https://go.dev), organized for learners and practitioners. Whether you're writing your first `Hello, World!` or digging into compiler internals, there's something here for you.
 
+> Generated from [golang/website](https://github.com/golang/website) at commit [`8cadfa8`](https://github.com/golang/website/commit/8cadfa80f04808c58bb305a2bee8d2964557877b).
+
 ## Contents
 
 - [Start Here](#start-here)

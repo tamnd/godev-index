@@ -212,10 +212,19 @@ func anchor(label string) string {
 	return a
 }
 
-func generate(cfg Config, idx map[string]meta) string {
+func generate(cfg Config, idx map[string]meta, commit string) string {
 	var b strings.Builder
 
 	fmt.Fprintf(&b, "# %s\n\n%s\n\n", cfg.Title, cfg.Intro)
+	if commit != "" {
+		short := commit
+		if len(short) > 7 {
+			short = short[:7]
+		}
+		fmt.Fprintf(&b,
+			"> Generated from [golang/website](https://github.com/golang/website) at commit [`%s`](https://github.com/golang/website/commit/%s).\n\n",
+			short, commit)
+	}
 
 	// Table of contents
 	b.WriteString("## Contents\n\n")
@@ -347,6 +356,7 @@ func main() {
 	contentDir := flag.String("content", "", "path to golang.org/x/website repository")
 	output := flag.String("o", "README.md", "output file path")
 	sectionsPath := flag.String("s", "", "path to sections.json (default: embedded)")
+	commitFlag := flag.String("commit", "", "commit hash of the source repo (shown in README)")
 	flag.Parse()
 	if *contentDir == "" && flag.NArg() > 0 {
 		*contentDir = flag.Arg(0)
@@ -368,12 +378,27 @@ func main() {
 	}
 	fmt.Fprintf(os.Stderr, "Loaded %d sections\n", len(cfg.Sections))
 
+	// Auto-detect commit from content repo
+	commit := *commitFlag
+	if commit == "" && *contentDir != "" {
+		if head, err := os.ReadFile(filepath.Join(*contentDir, ".git", "HEAD")); err == nil {
+			ref := strings.TrimSpace(string(head))
+			if strings.HasPrefix(ref, "ref: ") {
+				if hash, err := os.ReadFile(filepath.Join(*contentDir, ".git", ref[5:])); err == nil {
+					commit = strings.TrimSpace(string(hash))
+				}
+			} else {
+				commit = ref
+			}
+		}
+	}
+
 	idx := buildIndex(*contentDir, cfg)
 	if len(idx) > 0 {
 		fmt.Fprintf(os.Stderr, "Indexed %d content files\n", len(idx))
 	}
 
-	out := generate(cfg, idx)
+	out := generate(cfg, idx, commit)
 	if err := os.WriteFile(*output, []byte(out), 0644); err != nil {
 		fmt.Fprintf(os.Stderr, "error: %v\n", err)
 		os.Exit(1)
